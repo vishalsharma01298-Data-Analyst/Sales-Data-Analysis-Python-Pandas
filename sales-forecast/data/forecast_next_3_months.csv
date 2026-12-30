@@ -1,0 +1,4 @@
+month,forecast_sales_inr,method
+2026-01,2203135.16,Seasonal naive x YoY growth
+2026-02,2059842.22,Seasonal naive x YoY growth
+2026-03,2498631.9,Seasonal naive x YoY growth
