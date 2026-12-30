@@ -2,6 +2,8 @@
 
 Customer segmentation of an e-commerce order dataset using **RFM (Recency, Frequency, Monetary)** analysis in **Python (Pandas)** and **SQL**, to identify Champions, Loyal, At-Risk and Lost customers for targeted retention campaigns.
 
+![RFM Dashboard Preview](dashboard-preview.svg)
+
 > Note: The dataset in this project is synthetic, generated for portfolio demonstration.
 
 ## 📊 Dataset at a Glance

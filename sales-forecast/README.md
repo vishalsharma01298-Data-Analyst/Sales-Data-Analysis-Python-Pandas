@@ -2,6 +2,8 @@
 
 Monthly sales forecasting on 24 months of sales data (Jan 2024 – Dec 2025), comparing four simple methods with a backtest and forecasting **Jan–Mar 2026** with the most accurate one.
 
+![Sales Forecast Dashboard Preview](dashboard-preview.svg)
+
 > Note: The dataset in this project is synthetic, generated for portfolio demonstration.
 
 ## 📊 Data at a Glance

@@ -18,3 +18,6 @@ An end-to-end Exploratory Data Analysis (EDA) project using **Python (Pandas, Nu
 
 ### Files in this Repository
 * `sales_analysis.py` — Complete Python script for data cleaning & EDA.
+
+### Dashboard Preview
+![Sales Analysis Dashboard Preview](dashboard-preview.svg)
