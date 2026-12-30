@@ -1,0 +1,121 @@
+customer_id,region,recency_days,frequency,monetary_inr,r_score,f_score,m_score,segment
+C080,East,10,13,76518.89,5,5,5,Champions
+C015,South,21,14,74704.63,4,5,5,Champions
+C005,North,40,13,71072.99,3,5,5,Loyal Customers
+C039,West,47,14,70360.16,3,5,5,Loyal Customers
+C114,South,6,12,66502.67,5,5,5,Champions
+C097,South,3,14,64138.24,5,5,5,Champions
+C073,West,9,11,63887.02,5,5,5,Champions
+C018,South,47,13,61295.89,3,5,5,Loyal Customers
+C017,West,26,12,58795.19,4,5,5,Champions
+C096,North,21,13,57843.54,4,5,5,Champions
+C105,West,28,12,57717.08,4,5,5,Champions
+C013,South,11,12,57211.57,5,5,5,Champions
+C086,North,28,8,57145.17,4,4,5,Champions
+C019,East,8,11,55221.37,5,5,5,Champions
+C070,East,41,10,54723.05,3,5,5,Loyal Customers
+C068,East,7,9,48969.46,5,5,5,Champions
+C091,East,13,12,48912.36,4,5,5,Champions
+C062,East,21,9,47294.5,4,5,5,Champions
+C112,North,52,12,47025.99,3,5,5,Loyal Customers
+C047,West,5,10,46301.83,5,5,5,Champions
+C102,East,2,10,45778.05,5,5,5,Champions
+C095,East,31,11,45760.59,3,5,5,Loyal Customers
+C084,South,2,11,35787.76,5,5,5,Champions
+C025,East,4,11,35279.45,5,5,5,Champions
+C014,East,3,9,34418.51,5,5,4,Champions
+C036,West,17,7,27355.66,4,4,4,Champions
+C111,North,11,7,26620.98,5,4,4,Champions
+C028,West,1,6,24799.86,5,3,4,Needs Attention
+C078,North,71,5,23789.28,2,3,4,At Risk
+C056,West,41,6,22455.43,3,3,4,Needs Attention
+C041,North,54,6,22296.2,3,3,4,Needs Attention
+C071,South,45,6,21985.59,3,3,4,Needs Attention
+C016,West,14,7,21229.12,4,4,4,Champions
+C052,South,23,7,20200.51,4,4,4,Champions
+C007,North,185,6,19666.71,1,3,4,At Risk
+C082,East,31,6,19101.05,3,3,4,Needs Attention
+C094,North,92,6,18964.71,2,3,4,At Risk
+C061,West,25,6,18415.53,4,3,4,Needs Attention
+C077,South,18,6,18396.83,4,3,4,Needs Attention
+C098,East,13,7,18270.41,4,4,4,Champions
+C067,South,63,6,18064.74,3,3,4,Needs Attention
+C044,East,113,4,17909.75,1,2,4,At Risk
+C089,East,9,6,17726.94,5,3,4,Needs Attention
+C108,West,26,5,17690.13,4,3,4,Needs Attention
+C081,East,12,7,17517.97,4,4,4,Champions
+C100,West,78,7,17454.5,2,4,4,Loyal Customers
+C093,South,45,6,17432.84,3,3,4,Needs Attention
+C107,North,6,5,17122.39,5,3,4,Needs Attention
+C033,South,30,6,16507.18,4,3,3,Needs Attention
+C045,North,34,6,16364.86,3,3,3,Needs Attention
+C065,East,65,5,16332.01,2,3,3,At Risk
+C002,East,52,6,16110.34,3,3,3,Needs Attention
+C008,North,105,6,15635.65,2,3,3,At Risk
+C010,North,281,5,15387.53,1,3,3,At Risk
+C069,East,11,4,14699.86,5,2,3,New / Promising
+C034,South,3,5,14083.0,5,3,3,Needs Attention
+C063,West,79,4,13880.53,2,2,3,At Risk
+C054,East,38,6,13808.72,3,3,3,Needs Attention
+C119,East,4,4,13537.37,5,2,3,New / Promising
+C085,West,69,5,13500.82,2,3,3,At Risk
+C058,West,18,6,12784.3,4,3,3,Needs Attention
+C120,West,73,5,12433.05,2,3,3,At Risk
+C072,South,1,4,12257.25,5,2,3,New / Promising
+C011,West,9,5,11985.82,5,3,3,Needs Attention
+C043,South,17,3,11443.56,4,1,3,New / Promising
+C022,East,188,3,11383.19,1,1,3,At Risk
+C046,West,42,4,11360.02,3,2,3,Needs Attention
+C099,West,6,3,10919.11,5,1,3,New / Promising
+C050,North,38,6,10443.12,3,3,3,Needs Attention
+C101,South,84,3,10194.77,2,1,3,At Risk
+C037,West,90,5,9669.81,2,3,3,At Risk
+C117,East,137,3,9628.01,1,1,3,At Risk
+C116,East,58,5,9615.03,3,3,2,Needs Attention
+C088,North,30,4,9405.98,4,2,2,New / Promising
+C076,West,19,3,9340.57,4,1,2,New / Promising
+C023,West,101,3,8194.79,2,1,2,Lost
+C074,South,93,3,8062.83,2,1,2,Lost
+C059,East,40,3,8001.8,3,1,2,Needs Attention
+C030,East,241,4,7836.7,1,2,2,Lost
+C106,East,32,3,7691.44,3,1,2,Needs Attention
+C021,North,284,2,7582.69,1,1,2,Lost
+C103,South,42,3,7354.89,3,1,2,Needs Attention
+C032,South,1,4,7212.71,5,2,2,New / Promising
+C042,South,252,3,7185.65,1,1,2,Lost
+C083,North,112,3,7081.55,2,1,2,Lost
+C049,West,110,4,7003.94,2,2,2,Lost
+C092,East,50,3,6701.3,3,1,2,Needs Attention
+C048,South,22,3,6674.2,4,1,2,New / Promising
+C109,East,188,2,6459.63,1,1,2,Lost
+C060,West,32,3,6337.47,3,1,2,Needs Attention
+C087,North,6,3,6306.54,5,1,2,New / Promising
+C064,South,126,4,6301.98,1,2,2,Lost
+C012,East,67,2,6033.93,2,1,2,Lost
+C020,West,178,3,5974.01,1,1,2,Lost
+C006,South,15,3,5740.66,4,1,2,New / Promising
+C057,South,178,3,5712.51,1,1,2,Lost
+C035,East,288,1,5464.25,1,1,1,Lost
+C110,East,81,3,4460.54,2,1,1,Lost
+C118,West,128,3,4398.82,1,1,1,Lost
+C104,East,221,2,3938.66,1,1,1,Lost
+C040,North,139,3,3744.53,1,1,1,Lost
+C115,South,95,2,3380.83,2,1,1,Lost
+C113,North,16,3,3179.65,4,1,1,New / Promising
+C003,South,165,1,3066.34,1,1,1,Lost
+C027,North,169,2,2994.34,1,1,1,Lost
+C001,West,332,1,2860.19,1,1,1,Lost
+C075,West,106,1,2738.77,2,1,1,Lost
+C066,North,278,1,2694.6,1,1,1,Lost
+C024,South,80,1,2238.06,2,1,1,Lost
+C009,East,302,1,1987.39,1,1,1,Lost
+C051,East,5,2,1927.91,5,1,1,New / Promising
+C090,North,99,1,1890.69,2,1,1,Lost
+C053,East,6,2,1824.19,5,1,1,New / Promising
+C079,South,228,1,1690.79,1,1,1,Lost
+C055,North,68,2,1490.16,2,1,1,Lost
+C031,South,97,2,1401.84,2,1,1,Lost
+C004,North,130,1,1064.16,1,1,1,Lost
+C026,North,346,1,978.65,1,1,1,Lost
+C029,East,104,1,901.78,2,1,1,Lost
+C038,South,99,1,788.53,2,1,1,Lost
